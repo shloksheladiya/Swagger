@@ -156,6 +156,14 @@ docs/screenshots/   README images
 
 `packages/docs-app/app` also contains example configs and specs (`example-*`, `stress-test-openapi-spec.ts`) used only by a development-mode config switcher for regression testing; they are excluded from production builds.
 
+## Development Challenges and Lessons Learned
+
+One of the more challenging aspects of this project was handling nested and recursive OpenAPI schema references. Since schemas can reference one another, a traditional recursive traversal can encounter circular dependencies. I implemented a normalization approach using WeakMap and cycle-safe recursive walkers to address this problem.
+
+Another important consideration was maintaining separation between the core API-processing logic and the React interface. Organizing the application into a TypeScript monorepo helped keep the code modular and allowed me to test individual components independently.
+
+Through this project, I gained practical experience with software architecture, API specifications, state management, automated testing, and designing reusable developer tools.
+
 ## License
 
 [MIT](LICENSE) © 2026 Shlok Sheladiya
