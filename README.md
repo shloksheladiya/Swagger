@@ -10,6 +10,16 @@ The demo documents the public [JSONPlaceholder](https://jsonplaceholder.typicode
 
 ![Operation reference view](docs/screenshots/desktop-operation.png)
 
+
+## Video Demonstration
+
+This video provides a walkthrough of the OpenAPI
+Documentation Platform, including its interactive API
+documentation, Try It Out functionality, technical
+architecture, and development challenges.
+
+https://github.com/user-attachments/assets/26263df5-a90a-42b9-af28-52b7cc93f4ea
+
 | Try It Out with a live response | Mobile navigation |
 | --- | --- |
 | ![Try It Out sending a real request and rendering the response](docs/screenshots/try-it-out-response.png) | ![Mobile navigation drawer](docs/screenshots/mobile-navigation.png) |
